@@ -1,3 +1,3 @@
 Yo# belajar-git 
-Saya sedang belajar Git dan GitHub
+INI SALAH, JANGAN DIPAKAI
 Saya sudah melakukan commit pertama.
